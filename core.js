@@ -2,7 +2,7 @@
 (function () {
   const PMS = (window.PMS = window.PMS || {});
   const { TODAY, weekday } = window.PMS_UTIL;
-  const LS_KEY = 'yunqi_pms_v2';
+  const LS_KEY = 'yunqi_pms_v3';
 
   const clone = (o) => JSON.parse(JSON.stringify(o));
   function loadState() {
@@ -363,7 +363,7 @@
             <div class="demo-tip"><span>${ico('sparkles', 16)}</span><div><b>演示账号已填入</b><small>账号 zoujurui　·　密码 123456　·　前厅经理</small></div><button type="button" class="link-btn" data-act="fill-demo">一键填入</button></div>
             <div class="login-foot">${ico('phone', 14)} 前台内线 8001　·　技术支持 内线 8002</div>
           </div>
-          <div class="lr-bottom">© 2026 云栖酒店管理信息系统 · 课设原型演示　|　作者：邹聚锐　202413054017</div>
+          <div class="lr-bottom">© 2026 云栖酒店管理信息系统 · 课设原型演示　|　作者：邹老师　202413054017</div>
         </section>
       </div>`;
     const form = document.getElementById('login-form');
@@ -571,7 +571,7 @@
     document.querySelectorAll('.menu-pop').forEach((m) => { m.hidden = true; });
     modal(`<div class="about"><div class="about-head"><span class="brand-mark">栖</span><div><b>云栖 PMS · 酒店管理信息系统</b><small>课设原型作品 · 全新原创交互演示</small></div></div>
       <p>本作品以酒店前厅真实业务流程为蓝本，覆盖 <b>登录与门店、房态管理、订单与预订、前台接待、收银账务、夜审、报表、会议室、客户与系统设置</b> 等模块，所有数据均为虚构演示数据。</p>
-      <div class="about-grid"><div><small>课程</small><b>酒店管理信息系统</b></div><div><small>作者</small><b>邹聚锐 · 24 级酒店管理</b></div><div><small>学号</small><b>202413054017</b></div><div><small>班级</small><b>24 酒管</b></div></div>
+      <div class="about-grid"><div><small>课程</small><b>酒店管理信息系统</b></div><div><small>作者</small><b>邹老师 · 24 级酒店管理</b></div><div><small>学号</small><b>202413054017</b></div><div><small>班级</small><b>24 酒管</b></div></div>
       <p class="about-note">提示：在「系统设置 → 操作日志」中可查看所有操作记录；在头像菜单可重置演示数据。</p></div>`, { title: '关于本原型', size: 'modal-md' });
   };
   PMS.acts['toggle-pw'] = (el) => {

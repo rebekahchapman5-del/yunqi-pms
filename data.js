@@ -245,7 +245,7 @@
 
   /* ---------- 员工 / 角色 / 配置 ---------- */
   const staff = [
-    { id: 's1', name: '邹聚锐', role: '前厅经理', dept: '前厅部', phone: '13800001001', account: 'zoujurui', status: 'active', joined: '2024-03-01' },
+    { id: 's1', name: '邹老师', role: '前厅经理', dept: '前厅部', phone: '13800001001', account: 'zoujurui', status: 'active', joined: '2024-03-01' },
     { id: 's2', name: '程晓', role: '前台接待', dept: '前厅部', phone: '13800001002', account: 'chengxiao', status: 'active', joined: '2024-06-12' },
     { id: 's3', name: '林可', role: '收银员', dept: '财务部', phone: '13800001003', account: 'linke', status: 'active', joined: '2024-08-20' },
     { id: 's4', name: '许宁', role: '夜审员', dept: '财务部', phone: '13800001004', account: 'xuning', status: 'active', joined: '2024-09-01' },
@@ -355,7 +355,7 @@
   ];
 
   const STORES = [
-    { id: 'st1', name: '云栖酒店 · 栖云路店', short: '栖云路店', address: '安顺市西秀区栖云路 18 号', rooms: 50, manager: '邹聚锐', phone: '0851-3888 8001', opened: '2024-03-01', status: 'active' },
+    { id: 'st1', name: '云栖酒店 · 栖云路店', short: '栖云路店', address: '安顺市西秀区栖云路 18 号', rooms: 50, manager: '邹老师', phone: '0851-3888 8001', opened: '2024-03-01', status: 'active' },
     { id: 'st2', name: '云栖酒店 · 湖畔店', short: '湖畔店', address: '安顺市平坝区湖畔路 6 号', rooms: 36, manager: '赵敏', phone: '0851-3888 8002', opened: '2025-06-18', status: 'active' }
   ];
 
@@ -367,7 +367,7 @@
     lostItems: LOST,
     session: {
       loggedIn: false,
-      user: { name: '邹聚锐', role: '前厅经理', dept: '前厅部', staffNo: 'YQ-001', account: 'zoujurui', avatar: '邹' }
+      user: { name: '邹老师', role: '前厅经理', dept: '前厅部', staffNo: 'YQ-001', account: 'zoujurui', avatar: '邹' }
     },
     rooms, roomTypes: ROOM_TYPES, reservations, guests, meetingRooms, meetings,
     staff, roles, paymentMethods, sources, features, logs: LOGS, notifications,
